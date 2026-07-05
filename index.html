@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priya's Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">priya<span>.</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Home / Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content" data-animate="fade-up">
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1>Priya's Portfolio</h1>
+      <p class="hero-subtext">A BBA student sharing her journey, skills, and computer fundamentals project.</p>
+      <a href="#about" class="btn btn-primary">Get Started</a>
+    </div>
+    <div class="hero-image" data-animate="fade-in">
+      <img src="https://images.unsplash.com/photo-1522252234503-e356532cafd5?auto=format&fit=crop&w=1200&q=80" alt="Laptop and desk workspace with notebook, representing digital learning" />
+    </div>
+    <div class="scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="section-inner">
+      <p class="section-eyebrow" data-animate="fade-up">About Me</p>
+      <h2 data-animate="fade-up">Hi, I'm Priya</h2>
+      <div class="about-grid">
+        <div class="about-text" data-animate="fade-up">
+          <p>My name is <strong>Priya</strong>.</p>
+          <p>I am a <strong>BBA student</strong>, and I created this website as part of my <strong>CCC (Course on Computer Concepts) project</strong> — an opportunity to apply what I've learned about computers and the internet in a real, hands-on way.</p>
+        </div>
+        <div class="about-card" data-animate="fade-up">
+          <div class="about-card-item">
+            <span class="about-icon">🎓</span>
+            <p>BBA Student</p>
+          </div>
+          <div class="about-card-item">
+            <span class="about-icon">💻</span>
+            <p>CCC Project</p>
+          </div>
+          <div class="about-card-item">
+            <span class="about-icon">🌱</span>
+            <p>Always Learning</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="section-inner">
+      <p class="section-eyebrow" data-animate="fade-up">What I Know</p>
+      <h2 data-animate="fade-up">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-animate="fade-up">
+          <div class="skill-icon">📝</div>
+          <h3>MS Word</h3>
+        </div>
+        <div class="skill-card" data-animate="fade-up">
+          <div class="skill-icon">📊</div>
+          <h3>MS Excel</h3>
+        </div>
+        <div class="skill-card" data-animate="fade-up">
+          <div class="skill-icon">📽️</div>
+          <h3>PowerPoint</h3>
+        </div>
+        <div class="skill-card" data-animate="fade-up">
+          <div class="skill-icon">🌐</div>
+          <h3>Internet</h3>
+        </div>
+        <div class="skill-card" data-animate="fade-up">
+          <div class="skill-icon">🧩</div>
+          <h3>HTML</h3>
+        </div>
+        <div class="skill-card" data-animate="fade-up">
+          <div class="skill-icon">🎨</div>
+          <h3>CSS</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section gallery">
+    <div class="section-inner">
+      <p class="section-eyebrow" data-animate="fade-up">A Glimpse</p>
+      <h2 data-animate="fade-up">Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Laptop with code on screen" />
+        </div>
+        <div class="gallery-item" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?auto=format&fit=crop&w=800&q=80" alt="Computer circuit board close-up" />
+        </div>
+        <div class="gallery-item" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="Desktop computer setup" />
+        </div>
+        <div class="gallery-item" data-animate="fade-up">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80" alt="Modern keyboard and technology workspace" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="section-inner">
+      <p class="section-eyebrow" data-animate="fade-up">Get In Touch</p>
+      <h2 data-animate="fade-up">Contact Me</h2>
+      <form class="contact-form" id="contactForm" data-animate="fade-up">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Your phone number" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+        <p class="form-success" id="formSuccess">Thank you! Your message has been received.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Priya | CCC Project</p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
